@@ -216,3 +216,4 @@ If you encounter any issues or have questions, please check the troubleshooting 
 
 **Made with ❤️ for smart home automation**
 
+
